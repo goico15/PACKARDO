@@ -1,5 +1,5 @@
 # Arma PACKARDO-Setup.exe con los Release ya compilados. Usa el csc.exe que trae Windows.
-param([string]$Tools = 'C:\Users\agust\tools\build', [string]$ObsData = '', [string]$Work = "$env:TEMP\packardo", [string]$Out = "$PSScriptRoot\..\PACKARDO-Setup.exe")
+param([string]$Tools = "$env:USERPROFILE\tools\build", [string]$ObsData = "$PSScriptRoot\..\codigo\AhiSeEscuchaMejor\Receiver\obs\data", [string]$Work = "$env:TEMP\packardo", [string]$Out = "$PSScriptRoot\..\PACKARDO-Setup.exe")
 $ErrorActionPreference = 'Stop'
 $Out = [IO.Path]::GetFullPath($Out)
 if (Test-Path $Work) { Remove-Item -Recurse -Force $Work }

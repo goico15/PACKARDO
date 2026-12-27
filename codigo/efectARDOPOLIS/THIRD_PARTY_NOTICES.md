@@ -1,0 +1,4 @@
+- JUCE 9.0.7 (Raw Material Software): licencia AGPLv3 o comercial. Distribuir el plugin exige cumplir una de las dos.
+- VST3 SDK (Steinberg), incluido en JUCE. VST es marca de Steinberg Media Technologies GmbH.
+- Arte: kit efectARDOPOLIS. La mascota sale del concepto artístico del kit; verificar permisos antes de publicar.
+- La interfaz usa la fuente Consolas instalada en Windows; no se incluye en el plugin.

@@ -1,0 +1,6 @@
+- JUCE 9.0.7 (Raw Material Software): licencia AGPLv3 o comercial. Distribuir el plugin exige cumplir una de las dos.
+- VST3 SDK (Steinberg), incluido en JUCE. VST es marca de Steinberg Media Technologies GmbH.
+- Lectores FLAC y Ogg Vorbis (Xiph.Org, licencia tipo BSD), incluidos en JUCE. MP3 y WMA los lee Windows.
+- Perfiles de tonalidad: Albrecht y Shanahan, "The Use of Large Corpora to Train a New Type of Key-Finding Algorithm", Music Perception 31(1), 2013.
+- Arte: kit QMEE. Logo y personajes derivan de imágenes aportadas por el usuario; verificar permisos antes de publicar.
+- La interfaz usa las fuentes Bahnschrift y Arial Black de Windows; no se incluyen en el plugin.

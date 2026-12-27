@@ -1,0 +1,1730 @@
+{
+  "atlas": "webcam/animation_atlas.png",
+  "frame_width": 160,
+  "frame_height": 120,
+  "width": 1280,
+  "height": 2400,
+  "fps": 8.33,
+  "states": {
+    "IDLE": {
+      "loop": true,
+      "source": "idle",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_00.png"
+        },
+        {
+          "rect": [
+            160,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_01.png"
+        },
+        {
+          "rect": [
+            320,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_02.png"
+        },
+        {
+          "rect": [
+            480,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_03.png"
+        },
+        {
+          "rect": [
+            640,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_04.png"
+        },
+        {
+          "rect": [
+            800,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_05.png"
+        },
+        {
+          "rect": [
+            960,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            0,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/idle_07.png"
+        }
+      ]
+    },
+    "CONNECTING": {
+      "loop": true,
+      "source": "clip",
+      "frames": [
+        {
+          "rect": [
+            0,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_00.png"
+        },
+        {
+          "rect": [
+            160,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_01.png"
+        },
+        {
+          "rect": [
+            320,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_02.png"
+        },
+        {
+          "rect": [
+            480,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_03.png"
+        },
+        {
+          "rect": [
+            640,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_04.png"
+        },
+        {
+          "rect": [
+            800,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_05.png"
+        },
+        {
+          "rect": [
+            960,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            120,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connecting_07.png"
+        }
+      ]
+    },
+    "CONNECTED": {
+      "loop": false,
+      "source": "connected",
+      "frames": [
+        {
+          "rect": [
+            0,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_00.png"
+        },
+        {
+          "rect": [
+            160,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_01.png"
+        },
+        {
+          "rect": [
+            320,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_02.png"
+        },
+        {
+          "rect": [
+            480,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_03.png"
+        },
+        {
+          "rect": [
+            640,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_04.png"
+        },
+        {
+          "rect": [
+            800,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_05.png"
+        },
+        {
+          "rect": [
+            960,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            240,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/connected_07.png"
+        }
+      ]
+    },
+    "SENDING": {
+      "loop": true,
+      "source": "clip",
+      "frames": [
+        {
+          "rect": [
+            0,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_00.png"
+        },
+        {
+          "rect": [
+            160,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_01.png"
+        },
+        {
+          "rect": [
+            320,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_02.png"
+        },
+        {
+          "rect": [
+            480,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_03.png"
+        },
+        {
+          "rect": [
+            640,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_04.png"
+        },
+        {
+          "rect": [
+            800,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_05.png"
+        },
+        {
+          "rect": [
+            960,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            360,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/sending_07.png"
+        }
+      ]
+    },
+    "NO_SIGNAL": {
+      "loop": true,
+      "source": "idle",
+      "frames": [
+        {
+          "rect": [
+            0,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_00.png"
+        },
+        {
+          "rect": [
+            160,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_01.png"
+        },
+        {
+          "rect": [
+            320,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_02.png"
+        },
+        {
+          "rect": [
+            480,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_03.png"
+        },
+        {
+          "rect": [
+            640,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_04.png"
+        },
+        {
+          "rect": [
+            800,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_05.png"
+        },
+        {
+          "rect": [
+            960,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            480,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/no_signal_07.png"
+        }
+      ]
+    },
+    "DISCONNECTED": {
+      "loop": false,
+      "source": "idle",
+      "frames": [
+        {
+          "rect": [
+            0,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_00.png"
+        },
+        {
+          "rect": [
+            160,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_01.png"
+        },
+        {
+          "rect": [
+            320,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_02.png"
+        },
+        {
+          "rect": [
+            480,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_03.png"
+        },
+        {
+          "rect": [
+            640,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_04.png"
+        },
+        {
+          "rect": [
+            800,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_05.png"
+        },
+        {
+          "rect": [
+            960,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            600,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/disconnected_07.png"
+        }
+      ]
+    },
+    "RECONNECTING": {
+      "loop": true,
+      "source": "clip",
+      "frames": [
+        {
+          "rect": [
+            0,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_00.png"
+        },
+        {
+          "rect": [
+            160,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_01.png"
+        },
+        {
+          "rect": [
+            320,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_02.png"
+        },
+        {
+          "rect": [
+            480,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_03.png"
+        },
+        {
+          "rect": [
+            640,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_04.png"
+        },
+        {
+          "rect": [
+            800,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_05.png"
+        },
+        {
+          "rect": [
+            960,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            720,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reconnecting_07.png"
+        }
+      ]
+    },
+    "RECEIVER_MISSING": {
+      "loop": true,
+      "source": "surprised",
+      "frames": [
+        {
+          "rect": [
+            0,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_00.png"
+        },
+        {
+          "rect": [
+            160,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_01.png"
+        },
+        {
+          "rect": [
+            320,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_02.png"
+        },
+        {
+          "rect": [
+            480,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_03.png"
+        },
+        {
+          "rect": [
+            640,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_04.png"
+        },
+        {
+          "rect": [
+            800,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_05.png"
+        },
+        {
+          "rect": [
+            960,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            840,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/receiver_missing_07.png"
+        }
+      ]
+    },
+    "ERROR": {
+      "loop": false,
+      "source": "surprised",
+      "frames": [
+        {
+          "rect": [
+            0,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_00.png"
+        },
+        {
+          "rect": [
+            160,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_01.png"
+        },
+        {
+          "rect": [
+            320,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_02.png"
+        },
+        {
+          "rect": [
+            480,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_03.png"
+        },
+        {
+          "rect": [
+            640,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_04.png"
+        },
+        {
+          "rect": [
+            800,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_05.png"
+        },
+        {
+          "rect": [
+            960,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            960,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/error_07.png"
+        }
+      ]
+    },
+    "CLIPPING": {
+      "loop": false,
+      "source": "surprised",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1080,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/clipping_07.png"
+        }
+      ]
+    },
+    "MUTE": {
+      "loop": true,
+      "source": "idle",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1200,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/mute_07.png"
+        }
+      ]
+    },
+    "MONITOR": {
+      "loop": false,
+      "source": "connected",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1320,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/monitor_07.png"
+        }
+      ]
+    },
+    "RECORDING": {
+      "loop": true,
+      "source": "clip",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1440,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/recording_07.png"
+        }
+      ]
+    },
+    "RECORD_DONE": {
+      "loop": false,
+      "source": "connected",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1560,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_done_07.png"
+        }
+      ]
+    },
+    "RECORD_ERROR": {
+      "loop": false,
+      "source": "surprised",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1680,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/record_error_07.png"
+        }
+      ]
+    },
+    "CLICK_REACTION": {
+      "loop": false,
+      "source": "connected",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1800,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/click_reaction_07.png"
+        }
+      ]
+    },
+    "RESET": {
+      "loop": false,
+      "source": "idle",
+      "frames": [
+        {
+          "rect": [
+            0,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_00.png"
+        },
+        {
+          "rect": [
+            160,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_01.png"
+        },
+        {
+          "rect": [
+            320,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_02.png"
+        },
+        {
+          "rect": [
+            480,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_03.png"
+        },
+        {
+          "rect": [
+            640,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_04.png"
+        },
+        {
+          "rect": [
+            800,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_05.png"
+        },
+        {
+          "rect": [
+            960,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            1920,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/reset_07.png"
+        }
+      ]
+    },
+    "BUFFER_WARN": {
+      "loop": false,
+      "source": "surprised",
+      "frames": [
+        {
+          "rect": [
+            0,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_00.png"
+        },
+        {
+          "rect": [
+            160,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_01.png"
+        },
+        {
+          "rect": [
+            320,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_02.png"
+        },
+        {
+          "rect": [
+            480,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_03.png"
+        },
+        {
+          "rect": [
+            640,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_04.png"
+        },
+        {
+          "rect": [
+            800,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_05.png"
+        },
+        {
+          "rect": [
+            960,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            2040,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/buffer_warn_07.png"
+        }
+      ]
+    },
+    "PAUSED": {
+      "loop": true,
+      "source": "idle",
+      "frames": [
+        {
+          "rect": [
+            0,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_00.png"
+        },
+        {
+          "rect": [
+            160,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_01.png"
+        },
+        {
+          "rect": [
+            320,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_02.png"
+        },
+        {
+          "rect": [
+            480,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_03.png"
+        },
+        {
+          "rect": [
+            640,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_04.png"
+        },
+        {
+          "rect": [
+            800,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_05.png"
+        },
+        {
+          "rect": [
+            960,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            2160,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/paused_07.png"
+        }
+      ]
+    },
+    "TEST_SIGNAL": {
+      "loop": false,
+      "source": "connected",
+      "frames": [
+        {
+          "rect": [
+            0,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_00.png"
+        },
+        {
+          "rect": [
+            160,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_01.png"
+        },
+        {
+          "rect": [
+            320,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_02.png"
+        },
+        {
+          "rect": [
+            480,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_03.png"
+        },
+        {
+          "rect": [
+            640,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_04.png"
+        },
+        {
+          "rect": [
+            800,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_05.png"
+        },
+        {
+          "rect": [
+            960,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_06.png"
+        },
+        {
+          "rect": [
+            1120,
+            2280,
+            160,
+            120
+          ],
+          "duration_ms": 120,
+          "path": "webcam/frames/test_signal_07.png"
+        }
+      ]
+    }
+  }
+}
