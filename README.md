@@ -40,10 +40,15 @@ Para compilar hacen falta CMake, Visual Studio Build Tools 2022 (C++) y JUCE 9.0
 
 Con los 4 compilados, `instalador\build.ps1` arma el setup y `instalador\test.ps1` lo prueba en una carpeta temporal.
 
-## Antes de compartirlo
+## Licencia
 
-- **JUCE 9.0.7** es AGPLv3 o licencia de JUCE. Con AGPLv3, quien recibe los plugins tiene que recibir también este código bajo esa licencia. Con la licencia de JUCE el código puede quedar cerrado.
-- **El receptor de OBS** enlaza con libobs (GPLv2 o posterior): su código tiene que acompañarlo siempre, sea cual sea la opción con JUCE.
-- **El arte necesita permiso de sus dueños.** autoTROLL usa Trollface, que tiene derechos de autor. QUE MIERDA ESTOY ESCUCHANDO? y AHI SE ESCUCHA MEJOR? muestran personas sacadas de imágenes y de un video.
-- Todavía no se eligió una licencia para este repo: hasta entonces, nadie más tiene permiso para redistribuirlo.
-- VST es marca de Steinberg Media Technologies GmbH. FL Studio y OBS son de sus titulares.
+Copyright (C) 2026 ARDOPOLIS (goico15).
+
+El código de los 4 plugins y del instalador es software libre bajo la [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only), sin ninguna garantía. Podés usarlo, modificarlo y compartirlo; si lo compartís, tenés que dar también el código, con esta misma licencia.
+
+- **Receptor de OBS** (`codigo/AhiSeEscuchaMejor/Receiver/obs/plugin.cpp`): GPL-2.0-or-later, compatible con lo anterior.
+- **JUCE 9.0.7** se usa bajo AGPLv3. El resto de los componentes figura en el `THIRD_PARTY_NOTICES.md` de cada plugin.
+
+**El arte no está incluido en esta licencia.** Los personajes y logos de las carpetas `Assets` son de sus dueños. autoTROLL usa Trollface, que tiene derechos de autor; QUE MIERDA ESTOY ESCUCHANDO? y AHI SE ESCUCHA MEJOR? muestran personas sacadas de imágenes y de un video. Para redistribuirlos hace falta su permiso o reemplazar esos dibujos.
+
+VST es marca de Steinberg Media Technologies GmbH. FL Studio y OBS son de sus titulares.
